@@ -17,10 +17,10 @@ st.text("This is your first interactive data app using Python!")    #: Displays 
 st.text_area('Description') #Description area 
 
 ##########"
-st.success("yesssssssssssss!!!")
-st.error("something  went wrong")
-st.info('info')
-st.warning("be carful !!")
+st.success("Success")
+st.error("Error")
+st.info('Information')
+st.warning("Warning")
 #############
 
 st.date_input("Your birthday") 
@@ -30,10 +30,10 @@ st.number_input("Pick a number", 0, 10)
 
 
 # Audio
-st.audio("https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3")
+st.audio("https://soundcloud.com/momos-gsm/coran?utm_source=clipboard&utm_medium=text&utm_campaign=social_sharing")
 
 # Video
-st.video("https://www.youtube.com/watch?v=dQw4w9WgXcQ")
+st.video("https://www.youtube.com/watch?v=aWTHJc85eiY")
 
 
 ##########
